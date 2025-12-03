@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/5d1c397ca2e846748e6b1549cc85e4cd/artifacts
+deleted_time: 1764534631083
+end_time: 1764532460576
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 5d1c397ca2e846748e6b1549cc85e4cd
+run_name: Xgboost Classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764532451050
+status: 3
+tags: []
+user_id: speedlink

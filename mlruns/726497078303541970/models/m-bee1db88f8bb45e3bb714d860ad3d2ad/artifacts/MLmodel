@@ -1,0 +1,34 @@
+artifact_path: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/models/m-bee1db88f8bb45e3bb714d860ad3d2ad/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+is_signature_from_type_hint: false
+mlflow_version: 3.6.0
+model_id: m-bee1db88f8bb45e3bb714d860ad3d2ad
+model_size_bytes: 292029
+model_uuid: m-bee1db88f8bb45e3bb714d860ad3d2ad
+prompts: null
+run_id: 6b25012a67ce405999565a435de44512
+signature:
+  inputs: '[{"type": "long", "name": "Age", "required": true}, {"type": "long", "name":
+    "Sex", "required": true}, {"type": "long", "name": "Job", "required": true}, {"type":
+    "integer", "name": "Housing", "required": true}, {"type": "long", "name": "Saving
+    accounts", "required": true}, {"type": "long", "name": "Checking account", "required":
+    true}, {"type": "long", "name": "Credit amount", "required": true}, {"type": "long",
+    "name": "Duration", "required": true}, {"type": "integer", "name": "Purpose",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-11-30 20:26:18.814369'

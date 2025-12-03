@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/4979fe635a1d42ad867cc7d88b3b3e43/artifacts
+deleted_time: 1764533237866
+end_time: 1764532908768
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 4979fe635a1d42ad867cc7d88b3b3e43
+run_name: popular-gull-705
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764532895783
+status: 3
+tags: []
+user_id: speedlink

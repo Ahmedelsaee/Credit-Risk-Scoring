@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/models/m-19f0a11be32d4b4a90cc2dd85dedd767/artifacts
+creation_timestamp: 1764508165089
+experiment_id: '726497078303541970'
+last_updated_timestamp: 1764508171188
+model_id: m-19f0a11be32d4b4a90cc2dd85dedd767
+model_type: null
+name: model
+source_run_id: 41f4a360c66949939653aa44122d3b69
+status: 2
+status_message: null

@@ -1,0 +1,13 @@
+digest: 157bdb4f
+name: dataset
+profile: '{"num_rows": 800, "num_elements": 7200}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "Age", "required": true}, {"type":
+  "long", "name": "Sex", "required": true}, {"type": "long", "name": "Job", "required":
+  true}, {"type": "integer", "name": "Housing", "required": true}, {"type": "long",
+  "name": "Saving accounts", "required": true}, {"type": "long", "name": "Checking
+  account", "required": true}, {"type": "long", "name": "Credit amount", "required":
+  true}, {"type": "long", "name": "Duration", "required": true}, {"type": "integer",
+  "name": "Purpose", "required": true}]}'
+source: '{"tags": {"mlflow.user": "speedlink", "mlflow.source.name": "C:\\Users\\speedlink\\AppData\\Roaming\\Python\\Python310\\site-packages\\ipykernel_launcher.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

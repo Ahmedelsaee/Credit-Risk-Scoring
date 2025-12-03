@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/85d373b1cb244b19a4f405377ea91aac/artifacts
+deleted_time: 1764527195899
+end_time: 1764450919789
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 85d373b1cb244b19a4f405377ea91aac
+run_name: unequaled-cod-48
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764450863475
+status: 3
+tags: []
+user_id: speedlink

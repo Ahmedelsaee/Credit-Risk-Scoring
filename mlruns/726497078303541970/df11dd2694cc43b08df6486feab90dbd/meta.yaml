@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/df11dd2694cc43b08df6486feab90dbd/artifacts
+deleted_time: 1764526397888
+end_time: 1764513744829
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: df11dd2694cc43b08df6486feab90dbd
+run_name: welcoming-pig-290
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764513705684
+status: 3
+tags: []
+user_id: speedlink

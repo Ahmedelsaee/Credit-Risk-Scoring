@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/a8cf3733cc704da0b2bd2ce43976e460/artifacts
+deleted_time: 1764533237864
+end_time: 1764533000508
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: a8cf3733cc704da0b2bd2ce43976e460
+run_name: nebulous-cow-838
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764532989848
+status: 3
+tags: []
+user_id: speedlink

@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/88fdfb68c25a457281e0b7f476a5b029/artifacts
+deleted_time: 1764532177842
+end_time: 1764531926689
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 88fdfb68c25a457281e0b7f476a5b029
+run_name: salty-stork-473
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764531915286
+status: 3
+tags: []
+user_id: speedlink

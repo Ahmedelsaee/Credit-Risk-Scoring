@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/03e05910f3db45b0af821e0c982591ba/artifacts
+deleted_time: 1764532481284
+end_time: 1764532265412
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 03e05910f3db45b0af821e0c982591ba
+run_name: handsome-mole-559
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764532255765
+status: 3
+tags: []
+user_id: speedlink

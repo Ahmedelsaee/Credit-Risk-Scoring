@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/fee7b91610e948bdba80dc30908ee676/artifacts
+deleted_time: 1764532177846
+end_time: 1764531837265
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: fee7b91610e948bdba80dc30908ee676
+run_name: rambunctious-sow-74
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764531815032
+status: 3
+tags: []
+user_id: speedlink

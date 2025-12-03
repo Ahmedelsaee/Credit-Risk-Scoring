@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/db786244b7c546c3b9be8db6ad0e14e9/artifacts
+end_time: 1764703903522
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: active
+run_id: db786244b7c546c3b9be8db6ad0e14e9
+run_name: flawless-perch-255
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764703850786
+status: 3
+tags: []
+user_id: speedlink

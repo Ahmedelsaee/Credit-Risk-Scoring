@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/3543f990987a4c1e9e007f23adb48acb/artifacts
+end_time: 1764711688235
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: active
+run_id: 3543f990987a4c1e9e007f23adb48acb
+run_name: worried-loon-160
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764711618119
+status: 3
+tags: []
+user_id: speedlink

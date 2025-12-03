@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/77d4e66be9304c2d952502a285bc784c/artifacts
+end_time: 1764704153620
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: active
+run_id: 77d4e66be9304c2d952502a285bc784c
+run_name: big-vole-528
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764704145779
+status: 3
+tags: []
+user_id: speedlink

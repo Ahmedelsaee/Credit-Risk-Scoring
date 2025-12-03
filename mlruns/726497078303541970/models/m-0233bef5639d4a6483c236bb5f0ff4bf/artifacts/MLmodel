@@ -1,0 +1,34 @@
+artifact_path: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/models/m-0233bef5639d4a6483c236bb5f0ff4bf/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.10.10
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.1.2
+is_signature_from_type_hint: false
+mlflow_version: 3.6.0
+model_id: m-0233bef5639d4a6483c236bb5f0ff4bf
+model_size_bytes: 55705
+model_uuid: m-0233bef5639d4a6483c236bb5f0ff4bf
+prompts: null
+run_id: c25a8276a2d147329255dda66c2af913
+signature:
+  inputs: '[{"type": "long", "name": "Age", "required": true}, {"type": "long", "name":
+    "Sex", "required": true}, {"type": "long", "name": "Job", "required": true}, {"type":
+    "integer", "name": "Housing", "required": true}, {"type": "long", "name": "Saving
+    accounts", "required": true}, {"type": "long", "name": "Checking account", "required":
+    true}, {"type": "long", "name": "Credit amount", "required": true}, {"type": "long",
+    "name": "Duration", "required": true}, {"type": "integer", "name": "Purpose",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-11-30 19:53:43.903162'

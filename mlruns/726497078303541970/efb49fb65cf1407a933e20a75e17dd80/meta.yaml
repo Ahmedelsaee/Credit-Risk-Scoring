@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/efb49fb65cf1407a933e20a75e17dd80/artifacts
+deleted_time: 1764526397866
+end_time: 1764516089605
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: efb49fb65cf1407a933e20a75e17dd80
+run_name: rogue-cat-383
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764516080669
+status: 3
+tags: []
+user_id: speedlink

@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/41f4a360c66949939653aa44122d3b69/artifacts
+deleted_time: 1764526397821
+end_time: 1764508173186
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 41f4a360c66949939653aa44122d3b69
+run_name: adaptable-hare-723
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764508164929
+status: 3
+tags: []
+user_id: speedlink

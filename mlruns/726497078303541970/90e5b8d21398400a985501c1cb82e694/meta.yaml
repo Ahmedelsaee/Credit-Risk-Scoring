@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/90e5b8d21398400a985501c1cb82e694/artifacts
+deleted_time: 1764533237906
+end_time: 1764533112038
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 90e5b8d21398400a985501c1cb82e694
+run_name: brawny-shark-81
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764533101947
+status: 3
+tags: []
+user_id: speedlink

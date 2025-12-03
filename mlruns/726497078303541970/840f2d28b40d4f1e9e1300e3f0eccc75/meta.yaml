@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/840f2d28b40d4f1e9e1300e3f0eccc75/artifacts
+deleted_time: 1764526397839
+end_time: 1764508202942
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 840f2d28b40d4f1e9e1300e3f0eccc75
+run_name: invincible-gull-792
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764508194886
+status: 3
+tags: []
+user_id: speedlink

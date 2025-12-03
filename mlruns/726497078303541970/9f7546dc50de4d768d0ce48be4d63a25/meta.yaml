@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/9f7546dc50de4d768d0ce48be4d63a25/artifacts
+deleted_time: 1764533237893
+end_time: 1764533173998
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 9f7546dc50de4d768d0ce48be4d63a25
+run_name: chill-quail-859
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764533164302
+status: 3
+tags: []
+user_id: speedlink

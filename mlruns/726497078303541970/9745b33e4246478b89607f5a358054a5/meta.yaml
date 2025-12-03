@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/9745b33e4246478b89607f5a358054a5/artifacts
+deleted_time: 1764533493023
+end_time: 1764533270756
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 9745b33e4246478b89607f5a358054a5
+run_name: thoughtful-hound-905
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764533260284
+status: 3
+tags: []
+user_id: speedlink

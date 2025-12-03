@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/17dc976dff0f4c18982023afe1df63ec/artifacts
+deleted_time: 1764526397845
+end_time: 1764508318782
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 17dc976dff0f4c18982023afe1df63ec
+run_name: adventurous-ram-220
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764508310704
+status: 3
+tags: []
+user_id: speedlink

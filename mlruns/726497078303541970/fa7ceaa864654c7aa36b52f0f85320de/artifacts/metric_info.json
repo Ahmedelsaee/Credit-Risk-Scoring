@@ -1,0 +1,6 @@
+{
+  "accuracy_score-2_X_test_scaled": "accuracy_score(y_true=y_test, y_pred=y_pred_rf)",
+  "accuracy_score-3_X_test_scaled": "accuracy_score(y_true=y_test, y_pred=y_pred_rf)",
+  "accuracy_score-4_X_test_scaled": "accuracy_score(y_true=y_test, y_pred=y_pred_rf)",
+  "accuracy_score_X_train_scaled": "accuracy_score(y_true=y_train, y_pred=<ndarray>)"
+}

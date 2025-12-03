@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/c25a8276a2d147329255dda66c2af913/artifacts
+deleted_time: 1764532481276
+end_time: 1764532434491
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: c25a8276a2d147329255dda66c2af913
+run_name: secretive-robin-98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764532422947
+status: 3
+tags: []
+user_id: speedlink

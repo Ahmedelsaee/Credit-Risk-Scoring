@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/b5329e6a5581425c8a38e5613d4cf968/artifacts
+deleted_time: 1764526397820
+end_time: 1764508051452
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: b5329e6a5581425c8a38e5613d4cf968
+run_name: respected-mole-44
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764508032217
+status: 3
+tags: []
+user_id: speedlink

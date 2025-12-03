@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/6a35deec48e2444caec2cf29e97014fe/artifacts
+deleted_time: 1764532311388
+end_time: 1764532230531
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 6a35deec48e2444caec2cf29e97014fe
+run_name: luxuriant-rook-875
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764532220648
+status: 3
+tags: []
+user_id: speedlink

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/d5e5aaf2646644f08dc99d779c3fdcbd/artifacts
+end_time: 1764527138055
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: active
+run_id: d5e5aaf2646644f08dc99d779c3fdcbd
+run_name: logisticRegression(base model)
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764527069575
+status: 3
+tags: []
+user_id: speedlink

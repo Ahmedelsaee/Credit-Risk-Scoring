@@ -1,0 +1,8 @@
+digest: 2dd20637
+name: dataset
+profile: '{"features_shape": [800, 9], "features_size": 7200, "features_nbytes": 28800}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float32\", \"shape\": [-1, 9]}}]", "targets": null}}'
+source: '{"tags": {"mlflow.user": "speedlink", "mlflow.source.name": "C:\\Users\\speedlink\\AppData\\Roaming\\Python\\Python310\\site-packages\\ipykernel_launcher.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

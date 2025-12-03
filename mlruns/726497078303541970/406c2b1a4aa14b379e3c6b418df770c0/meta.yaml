@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/406c2b1a4aa14b379e3c6b418df770c0/artifacts
+deleted_time: 1764533237903
+end_time: 1764533202499
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: 406c2b1a4aa14b379e3c6b418df770c0
+run_name: shivering-snail-716
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764533193339
+status: 3
+tags: []
+user_id: speedlink

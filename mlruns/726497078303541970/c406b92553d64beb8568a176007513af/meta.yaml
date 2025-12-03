@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/speedlink/Desktop/projects/Credit%20Risk%20Scoring/mlruns/726497078303541970/c406b92553d64beb8568a176007513af/artifacts
+deleted_time: 1764533591937
+end_time: 1764533561580
+entry_point_name: ''
+experiment_id: '726497078303541970'
+lifecycle_stage: deleted
+run_id: c406b92553d64beb8568a176007513af
+run_name: polite-cow-486
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764533550993
+status: 3
+tags: []
+user_id: speedlink
